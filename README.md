@@ -1,16 +1,16 @@
-## Hi there 👋
+🌿 Hey, moi c'est ywx ![Profile views](https://komarev.com/ghpvc/?username=ywxfivem&label=Profile%20views&color=0e75b6&style=flat)
+Développeur de scripts FiveM et de solutions pour les serveurs roleplay.
+---
+🚀 À propos
+🎮 Créateur de scripts FiveM
+🧩 Scripts pour ESX et QBCore
+⚡ Objectif : des ressources optimisées, propres et faciles à configurer
+🛠️ Stack et outils
+![icons](https://skillicons.dev)
+📦 Projets
+🚗 En développement ! 
 
-<!--
-**ywxfivem/ywxfivem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💬 Contact
+![Discord](https://discord.gg/ywx)
+---
+🌿 — ywx
