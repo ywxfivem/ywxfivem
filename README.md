@@ -1,6 +1,6 @@
 # 🌿 Hey, moi c'est ywx ![Profile views](https://komarev.com/ghpvc/?username=ywxfivem&label=Profile%20views&color=0e75b6&style=flat)
 
-Développeur de scripts FiveM
+- 🐒 Développeur de scripts FiveM
 
 ---
 
